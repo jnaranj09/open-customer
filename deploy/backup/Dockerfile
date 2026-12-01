@@ -8,7 +8,7 @@
 # Alpine signing keys, and the weekly rescan blocks a new CVE. restic stays the Alpine package
 # because it passes make image-scan and both official restic images fail it (guard
 # TestSupplyChainPins allows only these three in an apk add).
-FROM postgres:18.6-alpine@sha256:123b17998ccaf47e53b502e8c6a1e79afd8f579c6f3eec83c563da026f957395
+FROM postgres:18.6-alpine@sha256:9ba53c7d41ea093baf5c1ba635ba5434c4f979880527d49bb7d9237d3193085b
 
 RUN apk add --no-cache bash restic jq
 
